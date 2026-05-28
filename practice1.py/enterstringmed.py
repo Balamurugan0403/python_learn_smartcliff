@@ -1,0 +1,5 @@
+string=input("")
+print(len(string))
+print(string*2)
+print(string[0])
+print(string[0:4])
